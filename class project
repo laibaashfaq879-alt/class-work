@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Style Example</title>
+        <style>
+            h1 {
+                 text-decoration: overline;
+                 text-transform:lowercase;
+                 color: blue;
+            }
+            h2 {
+                 text-decoration: underline;
+                 text-transform:uppercase;
+                 color: green;
+            }
+            h3 {
+                 text-decoration: line-through;
+                 text-transform:capitalize;
+                 color: red;
+            }
+            h4 {
+                    text-decoration: none;
+                    text-transform:capitalize;
+                    color: purple;
+            }
+            </style>
+            <body>
+                <h1>Codingal</h1>
+                <h2>Learning</h2>
+                <h3> strss</h3>
+                <h4> programing</h4>
+            </body>
+    
+</html>
+        
+       
+       
